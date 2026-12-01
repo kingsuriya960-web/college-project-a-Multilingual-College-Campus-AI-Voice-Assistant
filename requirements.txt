@@ -1,0 +1,18 @@
+# Web app (FastAPI + the single-page frontend in voice-agent/web)
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+
+# AI pipeline: STT, LLM client, TTS
+openai>=1.50
+edge-tts>=6.1.12
+python-dotenv>=1.0
+
+# Speech-to-text fallbacks used when Groq is unavailable
+faster-whisper>=1.0
+SpeechRecognition>=3.10
+numpy>=1.26
+imageio-ffmpeg>=0.5
+
+# Tests
+pytest>=8.0

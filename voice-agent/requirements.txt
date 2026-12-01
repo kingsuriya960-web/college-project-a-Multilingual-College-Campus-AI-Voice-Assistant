@@ -1,0 +1,5 @@
+# The server, engine and frontend share the root dependency list.
+-r ../requirements.txt
+
+# Only needed for the legacy Gradio UI in app.py (not used by the web app).
+gradio>=5.0
