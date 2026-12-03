@@ -1,4 +1,14 @@
-# 🎓 Campus Voice AI — Multilingual College Assistant with Obsidian Memory
+# Campus Voice AI
+
+> A multilingual voice assistant for campus information, built with FastAPI, RAG, Whisper, Groq, Three.js, and edge-TTS.
+
+[![Tests](https://github.com/kingsuriya960-web/campus-voice-ai/actions/workflows/tests.yml/badge.svg)](https://github.com/kingsuriya960-web/campus-voice-ai/actions/workflows/tests.yml) [![Demo](https://img.shields.io/badge/demo-video-111827)](./demo/campus-voice-ai-demo.mp4) [![License](https://img.shields.io/badge/license-MIT-22c55e)](./LICENSE)
+
+## Demo
+
+[Watch the 70-second product demo](./demo/campus-voice-ai-demo.mp4) or view the [demo preview](./demo/preview.jpg).
+
+
 
 A self-learning voice assistant for a college campus. Students, parents, and visitors ask
 questions in **Bengali (বাংলা)**, **Hindi (हिंदी)**, or **English**, and the assistant answers
